@@ -17,8 +17,8 @@
   - [Customised Background](https://github.com/Shashank3736/captcha-canvas/wiki/Getting-Started#customised-background)
   - [Customised Trace Line](https://github.com/Shashank3736/captcha-canvas/wiki/Getting-Started#customised-trace-line)
   - [Customised Decoy](https://github.com/Shashank3736/captcha-canvas/wiki/Getting-Started#customised-decoy)
-  - [Customised Captcha](https://github.com/Shashank3736/captcha-canvas/wiki/Getting-Started#customised-decoy)
-- [FAQ](https://github.com/Shashank3736/captcha-canvas/wiki/Getting-Started#customised-decoy)
+  - [Customised Captcha](https://github.com/Shashank3736/captcha-canvas/wiki/Getting-Started#customised-captcha)
+- [FAQ](https://github.com/Shashank3736/captcha-canvas/wiki/Getting-Started#faq)
 
 ## Quick Example
 ## Captcha Generator Constructor
