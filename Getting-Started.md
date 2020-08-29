@@ -15,7 +15,7 @@ captcha.generate(); //return buffer of captcha image
 ```
 **Output:**
 
-![](https://media.discordapp.net/attachments/715527585995685889/748923668146552903/default.png)
+![](https://github.com/Shashank3736/captcha-canvas/blob/master/assets/captcha/default.png)
 ## Captcha Generator Constructor
 As we see in [Quick Example](https://github.com/Shashank3736/captcha-canvas/wiki/Getting-Started#quick-example), we need to get CaptchaGenerator constructor in order to create captcha. This constructor also provides us too many [Methods to customize](https://github.com/Shashank3736/captcha-canvas/wiki/Getting-Started#methods).
 
@@ -30,4 +30,4 @@ Now we can use it to run some methods and access [captcha properties](https://gi
 ## Customisation
 You can customize every part of the captcha by using the methods. Methods are the way for now to change config. for captcha, decoy, background, and trace line. Check out examples section for all examples.
 
-![](./assets/captcha/default.png)
+![](https://github.com/Shashank3736/captcha-canvas/blob/master/assets/captcha/default.png)
