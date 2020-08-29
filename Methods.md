@@ -1,0 +1,1 @@
+Methods available in development version of captcha-canvas
